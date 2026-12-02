@@ -1,0 +1,18 @@
+{
+  "name": "toto-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "토토랑 이야기해요 - 미취학 아이 마음 친구 웹앱 (Netlify)",
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy",
+    "deploy:prod": "netlify deploy --prod"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
